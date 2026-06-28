@@ -1,0 +1,6 @@
+9780134685991,Effective Java,Joshua Bloch,2018,true,,null
+9781617294945,Spring in Action,Craig Walls,2020,true,,null
+9781492052205,Fluent Python,Luciano Ramalho,2021,true,,null
+9789355423481,Clean Code,Robert C. Martin,2008,true,,null
+9789352134567, Head First Java,Kathy Sierra,2022,true,,null
+9788120345963,Computer Networks,Andrew S. Tanenbaum,2019,true,,null

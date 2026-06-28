@@ -1,0 +1,17 @@
+# Build output
+bin/
+out/
+target/
+*.class
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# GitHub Java Modernize extension — generated session logs
+.github/modernize/java-upgrade/hooks/*.json
